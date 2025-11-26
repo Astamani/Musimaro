@@ -4,7 +4,7 @@
   "description": "Backend files for the Musimaro applicaton which is for streaming the online music",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon index.js",
+    "dev": "ts-node-dev --respawn src/server.ts",
     "start": "node index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
